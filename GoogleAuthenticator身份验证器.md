@@ -11,13 +11,14 @@ GoogleAuthenticator
 
 
 maven：
-`		<dependency><br/>
-			<groupId>commons-lang</groupId><br/>
-			<artifactId>commons-lang</artifactId><br/>
+
+		<dependency>
+			<groupId>commons-lang</groupId>
+			<artifactId>commons-lang</artifactId>
 			<version>2.4</version>
-		</dependency><br/>
-		<dependency><br/>
-			<groupId>org.apache.httpcomponents</groupId><br/>
-			<artifactId>httpclient</artifactId><br/>
-			<version>4.5.3</version><br/>
-		</dependency>`
+		</dependency>
+		<dependency>
+			<groupId>org.apache.httpcomponents</groupId>
+			<artifactId>httpclient</artifactId>
+			<version>4.5.3</version>
+		</dependency>
