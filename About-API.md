@@ -1,3 +1,6 @@
+
+对SpringBoot的学习练习Demo笔记，拿来即用，项目中可以直接拿来用，集成MyBatis（读写分离），Redis，ActiveMQ，Scheduling（动态刷新Cron表达式），Dubbo，logback，Google身份验证器
+
 GoogleAuthenticator
 
 依赖于APP（Google身份验证器或阿里巴巴的身份宝），需先下载此app，
